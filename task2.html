@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Розрахункова форма</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        hr {
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. Ваша вага -->
+    <div>
+        <label>Введіть вашу вагу в кг:
+            <input type="number" id="weightKg" value="60" oninput="updateWeight()">
+        </label>
+        <div>Ваша вага у фунтах: <output id="pounds">132</output></div>
+        <div>Ваша вага у центнерах: <output id="centner">0.6</output></div>
+    </div>
+
+    <hr>
+
+    <!-- 2. Калькулятор суми -->
+    <h3>Введіть 2 числа, щоб отримати суму</h3>
+    <form oninput="sumResult.value = parseInt(a.value) + parseInt(b.value)">
+        <input type="number" name="a" value="12"> +
+        <input type="number" name="b" value="4"> =
+        <output name="sumResult">16</output>
+    </form>
+
+    <hr>
+
+    <!-- 3. Поточне значення повзунка -->
+    <h3>Скільки ви хочете заробити?</h3>
+    <form oninput="rangeValue.value = rangeInput.value">
+        0 <input type="range" id="rangeInput" min="0" max="100" value="58"> 100
+        <br>
+        <output name="rangeValue">58</output>
+    </form>
+
+    <hr>
+
+    <!-- 4. Фінансовий калькулятор -->
+    <fieldset>
+        <legend>Розрахунок зарплати</legend>
+        <form oninput="
+            result.value = 
+                (hours.value * rate.value * (1 - tax.value)).toFixed(2)">
+            <label>Кількість годин:
+                <input type="number" id="hours" name="hours" value="10">
+            </label><br>
+            <label>Ставка ₴:
+                <input type="number" id="rate" name="rate" value="20">
+            </label><br>
+            <label>Податок (0.20 = 20%):
+                <input type="number" id="tax" name="tax" step="0.01" value="0.20">
+            </label><br>
+            Зарплата всього: <b>грн</b> <output name="result">240.00</output><br><br>
+            <button type="submit">Обчислити</button>
+            <button type="reset">Очистити</button>
+        </form>
+    </fieldset>
+
+    <script>
+        function updateWeight() {
+            const kg = parseFloat(document.getElementById('weightKg').value);
+            document.getElementById('pounds').value = (kg * 2.20462).toFixed(0);
+            document.getElementById('centner').value = (kg / 100).toFixed(1);
+        }
+
+       
+        updateWeight();
+    </script>
+
+</body>
+</html>

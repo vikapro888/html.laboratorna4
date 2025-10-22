@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Форма реєстрації</title>
+</head>
+<body>
+    <form>
+        <table>
+            <tr>
+                <td>Логін:</td>
+                <td><input type="text" name="login1"></td>
+            </tr>
+            <tr>
+                <td>Пароль:</td>
+                <td><input type="password" name="password1"></td>
+            </tr>
+            <tr>
+                <td>Повторіть пароль:</td>
+                <td><input type="password" name="confirm_password1"></td>
+            </tr>
+            <tr>
+                <td>Стать:</td>
+                <td>
+                    <input type="radio" name="gender1" value="чоловік"> чоловік
+                    <input type="radio" name="gender1" value="жінка"> жінка
+                </td>
+            </tr>
+            <tr>
+                <td>Вкажіть країну:</td>
+                <td>
+                    <select name="country">
+                        <option value="ukraine">Україна</option>
+                        <option value="usa">США</option>
+                        <option value="germany">Німеччина</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Про себе:</td>
+                <td><textarea name="about" rows="4" cols="25">Я...</textarea></td>
+            </tr>
+            <tr>
+                <td colspan="2"><input type="submit" value="Відправити"></td>
+            </tr>
+        </table>
+    </form>
+
+    <hr>
+
+    <form>
+        <table>
+            <tr>
+                <td>Логін:</td>
+                <td><input type="text" name="login2"></td>
+            </tr>
+            <tr>
+                <td>Пароль:</td>
+                <td><input type="password" name="password2"></td>
+            </tr>
+            <tr>
+                <td>Повторіть пароль:</td>
+                <td><input type="password" name="confirm_password2"></td>
+            </tr>
+            <tr>
+                <td>Стать:</td>
+                <td>
+                    <input type="radio" name="gender2" value="чоловік"> чоловік
+                    <input type="radio" name="gender2" value="жінка"> жінка
+                </td>
+            </tr>
+            <tr>
+                <td>Вкажіть місто:</td>
+                <td>
+                    <select name="city" size="3">
+                        <option value="zhytomyr">Житомир</option>
+                        <option value="kyiv">Київ</option>
+                        <option value="lviv">Львів</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Інтереси:</td>
+                <td>
+                    <input type="checkbox" name="interest" value="football"> футбол
+                    <input type="checkbox" name="interest" value="chess"> шахи
+                    <input type="checkbox" name="interest" value="drawing"> малювання
+                    <input type="checkbox" name="interest" value="music"> музика
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <input type="reset" value="Очистити">
+                    <input type="submit" value="Відправити">
+                </td>
+            </tr>
+        </table>
+    </form>
+
+</body>
+</html>
